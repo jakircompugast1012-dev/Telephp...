@@ -1,0 +1,55 @@
+{
+  "name": "TelePhone Messenger",
+  "short_name": "TelePhone",
+  "description": "TelePhone Messenger - HD Audio & Video Calling and Instant Messaging App",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#008069",
+  "theme_color": "#008069",
+  "categories": [
+    "communication",
+    "social"
+  ],
+  "icons": [
+    {
+      "src": "telephone-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "telephone-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "telephone-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "display_override": [
+    "standalone",
+    "window-controls-overlay"
+  ],
+  "shortcuts": [
+    {
+      "name": "Recent Calls",
+      "short_name": "Calls",
+      "description": "View call history and place calls",
+      "url": "./?tab=calls",
+      "icons": [
+        {
+          "src": "telephone-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

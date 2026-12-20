@@ -1,0 +1,12 @@
+{
+  "name": "telephone-fcm-functions",
+  "description": "Firebase Cloud Functions for TelePhone incoming call FCM notifications & LiveKit 6-person group room tokens",
+  "engines": {
+    "node": "20"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.6.0",
+    "firebase-functions": "^5.1.1",
+    "livekit-server-sdk": "^2.9.0"
+  }
+}

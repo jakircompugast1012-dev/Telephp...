@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.jakircompugast1012_dev.twa",
+      "sha256_cert_fingerprints": [
+        "2A:50:A5:3B:99:AF:DC:90:12:92:05:91:9A:03:41:EB:94:EC:FB:E4:A3:95:BE:BA:ED:2F:D4:3A:E9:3E:43:8A",
+        "74:84:98:70:D8:B7:DC:BA:D9:50:6C:C2:43:F5:49:FD:95:90:CA:9B:3F:E1:7C:4A:D5:DE:3A:47:DD:E6:11:09"
+      ]
+    }
+  }
+]
